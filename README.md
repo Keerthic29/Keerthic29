@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="github-banner-dark.png" width="100%" alt="Saikeerthika Kudikala">
+</p>
 <h1 align="center">Hi, I'm Saikeerthika Kudikala</h1>
 
 <h3 align="center">Computer Science & Data Science | Software Development | AI & Data</h3>
