@@ -22,7 +22,7 @@ My work spans backend development, machine learning, data analytics and AI-power
 - Building AI/ML applications involving NLP, computer vision and LLMs.
 - Exploring backend systems, REST APIs and cloud technologies.
 - Interested in software engineering, data-driven applications and intelligent systems.
-
+###Technologies
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,java,c,mysql,fastapi,pytorch,opencv,aws,git,github,vscode" />
 </p>
@@ -66,4 +66,21 @@ Kamla Nehru Polytechnic for Women | 2021 – 2024
 
 <p align="center">
   <i>Building, experimenting, learning and improving through every project.</i>
+</p>
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Keerthic29&show_icons=true&theme=transparent&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=808080" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keerthic29&layout=compact&theme=transparent&hide_border=true&title_color=2563EB&text_color=808080" height="160" />
+</p>
+
+## Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/saikeerthika-kudikala-a31640328/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Keerthic29">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
