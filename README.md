@@ -23,22 +23,9 @@ My work spans backend development, machine learning, data analytics and AI-power
 - Exploring backend systems, REST APIs and cloud technologies.
 - Interested in software engineering, data-driven applications and intelligent systems.
 
-### Technical Skills
-
-**Programming Languages**
-`Python` `Java` `C` `SQL`
-
-**AI & Machine Learning**
-`PyTorch` `OpenCV` `BERT` `NLP` `GenAI` `LLMs`
-
-**Frameworks & Backend**
-`FastAPI` `Streamlit` `REST APIs`
-
-**Databases & Cloud**
-`SQLite` `AWS (S3, EC2)`
-
-**Developer Tools**
-`Git` `GitHub` `VS Code` `Ollama`
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,c,mysql,fastapi,pytorch,opencv,aws,git,github,vscode" />
+</p>
 
 ### Featured Projects
 
