@@ -1,53 +1,80 @@
 
-# Hi, I'm Saikeerthika Kudikala
+<h1 align="center">Hi, I'm Saikeerthika Kudikala</h1>
 
-### Computer Science & Data Science Student | Aspiring Software Engineer
+<h3 align="center">Computer Science & Data Science | Software Development | AI & Data</h3>
 
-I'm a Computer Science and Data Science student interested in building practical software solutions using programming, data science, and artificial intelligence.
+<p align="center">
+  <a href="https://linkedin.com/in/saikeerthika-kudikala-a31640328">LinkedIn</a> •
+  <a href="https://github.com/Keerthic29">GitHub</a>
+</p>
 
-- Currently exploring software development, AI/ML, and data engineering.
-- Experienced with Python, Java, SQL, and machine learning tools.
-- Interested in building real-world applications and solving technical problems.
-- Continuously learning and improving my development skills.
+---
 
-## Technical Skills
+### About Me
 
-**Programming:** Python, Java, C, SQL
+I build software applications and explore how programming, data and artificial intelligence can solve practical problems.
 
-**AI & Machine Learning:** PyTorch, OpenCV, NLP, BERT, GenAI, LLMs
+My work spans backend development, machine learning, data analytics and AI-powered applications. I enjoy taking an idea from its initial design to a working implementation, experimenting with different technologies and understanding the engineering behind each solution.
 
-**Backend & Frameworks:** FastAPI, Streamlit, REST APIs
+- Developing with Python, Java and SQL.
+- Building AI/ML applications involving NLP, computer vision and LLMs.
+- Exploring backend systems, REST APIs and cloud technologies.
+- Interested in software engineering, data-driven applications and intelligent systems.
 
-**Databases:** SQLite
+### Technical Skills
 
-**Cloud & Tools:** AWS, Git, GitHub, VS Code, Ollama
+**Programming Languages**
+`Python` `Java` `C` `SQL`
 
-## Featured Projects
+**AI & Machine Learning**
+`PyTorch` `OpenCV` `BERT` `NLP` `GenAI` `LLMs`
 
-### 1. NadirNet – Disaster Intelligence
-An offline AI-powered disaster intelligence assistant designed to support emergency response workflows.
+**Frameworks & Backend**
+`FastAPI` `Streamlit` `REST APIs`
 
-**Technologies:** Python, FastAPI, React, SQLite, Gemma, Ollama
+**Databases & Cloud**
+`SQLite` `AWS (S3, EC2)`
 
-### 2. Meme-Based Abusive Content Detection
-A machine learning project focused on identifying abusive and hateful content in multilingual memes.
+**Developer Tools**
+`Git` `GitHub` `VS Code` `Ollama`
 
-**Technologies:** Python, PyTorch, BERT, OpenCV, Streamlit
+### Featured Projects
 
-### 3. Amazon Sales Dashboard
-A data analytics project focused on exploring sales performance and presenting business insights through visualizations.
+**01. NadirNet – Disaster Intelligence**
 
-**Technologies:** Power BI, Data Analytics
+An offline AI-powered disaster intelligence assistant designed to support emergency response workflows, including triage, situation reporting and resource prioritization.
 
-## Education
+`Python` `FastAPI` `React` `SQLite` `Gemma` `Ollama`
+
+**02. Meme-Based Abusive Content Detection**
+
+A machine learning application focused on detecting abusive and hateful content in multilingual memes using text and image processing techniques.
+
+`Python` `PyTorch` `BERT` `OpenCV` `Streamlit`
+
+**03. Amazon Sales Dashboard**
+
+A business intelligence project exploring sales data through interactive visualizations and performance analysis.
+
+`Power BI` `Data Analytics`
+
+### Education
 
 **B.E. – Computer Science and Data Science**  
-MVSR Engineering College | 2024–2027
+MVSR Engineering College | 2024 – 2027
 
 **Diploma – Computer Science**  
-Kamla Nehru Polytechnic for Women | 2021–2024
+Kamla Nehru Polytechnic for Women | 2021 – 2024
 
-## Connect With Me
+### Currently Exploring
 
-- LinkedIn: https://linkedin.com/in/saikeerthika-kudikala-a31640328
-- GitHub: https://github.com/Keerthic29
+- Problem solving and data structures.
+- Backend development and API design.
+- Machine learning and practical AI applications.
+- Data analytics and engineering workflows.
+
+---
+
+<p align="center">
+  <i>Building, experimenting, learning and improving through every project.</i>
+</p>
